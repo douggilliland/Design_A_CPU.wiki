@@ -23,6 +23,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 
 == Instruction Set ==
 
+* [[IOP16 Instructions Detail]]
 * 14+ instructions
 
 <img src="https://raw.githubusercontent.com/douggilliland/Design_A_CPU/main/Docs/Opcodes.PNG"></img>
