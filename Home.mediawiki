@@ -62,6 +62,10 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 * Read strobe (a couple of clocks wide)
 * Write strobe (a couple of clocks wide)
 
+== Code Examples ==
+
+* [[IOP16 Code Examples]]
+
 == External References ==
 
 * [https://hackaday.io/project/180452-small-cpu-in-vhdl Hackaday.io page].
