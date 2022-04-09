@@ -1,5 +1,7 @@
 == Peripherals Set ==
 
+Peripheral are adapted from [https://github.com/douggilliland/MultiComp MultiComp].
+
 * ANSI Display (better)
 * VGA (2nd ANSI Display)
 * UART
