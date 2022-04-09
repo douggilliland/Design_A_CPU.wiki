@@ -6,7 +6,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 
 * 16-bit CPU
 ** Simple/consistent fields
-*** Instructions are always only 16-bits
+*** Instructions are always only 16-bits wide
 ** 4-bit opcode
 *** Some sub-instructions allow more than 16 instructions
 ** 4-bit register field (shared with address/offset)
