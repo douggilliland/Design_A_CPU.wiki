@@ -1,5 +1,7 @@
 == Instructions ==
 
+* Details of the instructions follow
+
 == Load Instruction ==
 
 === LRI - Load Register with Immediate Value ===
