@@ -2,11 +2,6 @@
 
 This CPU can be used as a Microcontroller replacement in an FPGA. The CPI is useful for offloading polled I/O or replacing CPUs in small applications. 
 
-=== External References ===
-
-* [https://hackaday.io/project/180452-small-cpu-in-vhdl Hackaday.io page].
-* [https://www.youtube.com/watch?v=ZtEJHF-pVU0&list=PLn__0BqzWEWNspQ0xkG5h-oSJ21EAet8H YouTube Video Series].
-
 == Features Set ==
 
 * 16-bit CPU
@@ -26,12 +21,18 @@ This CPU can be used as a Microcontroller replacement in an FPGA. The CPI is use
 
 * [[Assembler]]
 
-== Target Hardware ==
+== Hardware Requirements ==
 
 * Targeted at an FPGA implementation
 ** The CPU could easily be run on pretty much any FPGA
 ** Coded in VHDL
 * Small LUT/Memory footprint in FPGA
+** Uses 226 logic cells in an Altera EP4CE15
+** Minimum 2 of 1K SRAM blocks (depends on program size)
+*** Trade-off - SRAM could be replaced with logic cells (in theory)
+
+=== Target Hardware ===
+
 * The initial targeted hardware is the [https://www.aliexpress.com/item/33007471265.html?spm=a2g0o.store_pc_groupList.8148356.5.2f5a77a2912sNP QMTECH EP4CE15 FPGA card]
 ** This FPGA is inexpensive and powerful
 ** The CPU takes up very little of the resources of the FPGA
@@ -43,3 +44,8 @@ This CPU can be used as a Microcontroller replacement in an FPGA. The CPI is use
 * [https://www.aliexpress.com/item/33007471265.html?spm=a2g0o.store_pc_groupList.8148356.5.2f5a77a2912sNP QMTECH EP4CE15 FPGA card] - AliExpress page
 
 == Peripheral Support ==
+
+== External References ==
+
+* [https://hackaday.io/project/180452-small-cpu-in-vhdl Hackaday.io page].
+* [https://www.youtube.com/watch?v=ZtEJHF-pVU0&list=PLn__0BqzWEWNspQ0xkG5h-oSJ21EAet8H YouTube Video Series].
