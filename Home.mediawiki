@@ -2,12 +2,32 @@
 
 This CPU can be used as a Microcontroller replacement in an FPGA. The CPU is described on this [https://hackaday.io/project/180452-small-cpu-in-vhdl Hackaday.io page].
 
+[https://www.youtube.com/watch?v=ZtEJHF-pVU0&list=PLn__0BqzWEWNspQ0xkG5h-oSJ21EAet8H YouTube Video Series].
+
 == Features Set ==
 
 * 16-bit CPU
-* Coded in VHDL
 * 12.5 MIPS (4 of 50 MHz FPGA clocks)
+
+=== Instruction Set ===
+
 * 14+ instructions
+
+<img src="https://raw.githubusercontent.com/douggilliland/Design_A_CPU/main/Docs/Opcodes.PNG"></img>
+
+=== Assembler ===
+
 * [https://github.com/douggilliland/Design_A_CPU/tree/main/Assembler Assembler]
-* Wide [https://github.com/douggilliland/Design_A_CPU/tree/main/Periperals peripheral support]
+
+=== Target Hardware ===
+
+* Targeted at an FPGA implementation
+* Coded in VHDL
 * Small LUT/Memory footprint in FPGA
+* https://github.com/ChinaQMTECH/CYCLONE_IV_STARTER_KIT QMTECH CYCLONE IV STARTER KIT GitHub]
+** [https://github.com/douggilliland/FPGA_Cards/tree/master/QMTECH_CYCLONE_IV_STARTER_KIT QMTECH FPGA Files Reflector ]
+* [https://www.aliexpress.com/item/33007471265.html?spm=a2g0o.store_pc_groupList.8148356.5.2f5a77a2912sNP QMTECH EP4CE15 FPGA card] - AliExpress page
+
+<img src="https://raw.githubusercontent.com/douggilliland/Design_A_CPU/main/Docs/CycloneIV_Starter_Kit_P528-cropped.jpg?token=AALUDDTXH4AAMPMJKRVL2LDA5BCOI"></img>
+
+=== Peripheral Support ===
