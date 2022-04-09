@@ -17,7 +17,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 *** Reserved space in instruction set for up to 16 registers
 ** Registers are 8-bits
 
-== Block Diagram ==
+== IOP16 Block Diagram ==
 
 <img src="https://cdn.hackaday.io/images/4227861624281074683.PNG"></img>
 
