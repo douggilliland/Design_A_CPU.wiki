@@ -1,4 +1,4 @@
-== Instructions ==
+== IOP16 Instructions ==
 
 * Details of the instructions follow
 * Some instructions are psuedo-ops which are replaced with equivalent instructions
