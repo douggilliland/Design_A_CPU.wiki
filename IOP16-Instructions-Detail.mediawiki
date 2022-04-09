@@ -78,7 +78,7 @@
 * Add Register with immediate value
 * Store back into register
 
-=== CMP - Compare ===
+=== CMP - Compare Register with Immediate Value ===
 
 * Compare register with Immediate value
 * Set Conditional Code Register (CCR) bits
