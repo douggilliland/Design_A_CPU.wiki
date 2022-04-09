@@ -1,4 +1,4 @@
-'''Design A CPU Wiki pages'''
+== Design A CPU Wiki ==
 
 This CPU can be used as a Microcontroller replacement in an FPGA. The CPU is described on this [https://hackaday.io/project/180452-small-cpu-in-vhdl Hackaday.io page].
 
