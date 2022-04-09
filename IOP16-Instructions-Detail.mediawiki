@@ -1,14 +1,20 @@
 == Instructions ==
 
 * Details of the instructions follow
+* Some instructions are psuedo-ops which are replaced with equivalent instructions
+** Used as convenience
 
 == Load Instruction ==
+
+* Instruction to load register
 
 === LRI - Load Register with Immediate Value ===
 
 * Load a register with an immediate value
 
 == Peripheral Load/Store Instructions ==
+
+* Peripheral read/write instructions
 
 === IOR - I/O Read ===
 
@@ -20,6 +26,8 @@
 
 == Shift/Rotate Instructions ==
 
+* Shift/rotate instructions
+* Logical/arithmetic operations
 * The bottom 3-bits of the instruction have the count
 ** Count is set to 1
 ** Barrel shifter could be written to have other counts
@@ -56,7 +64,7 @@
 
 == ALU Instruction ==
 
-* Logical and Mathatical instructions
+* Logical and Mathematical instructions
 
 === XRI - Exclusive-OR Register with Immediate Value ===
 
@@ -111,11 +119,24 @@
 
 === BEQ - Branch if Equal ===
 
+* Psuedo-Instruction (same as BEZ)
 * If CCR Equal bit is set take branch
 
 === BNE - Branch if Not Equal ===
 
+* Psuedo-Instruction (Same as BNZ)
 * If CCR Equal bit is clear take branch
+
+== Misc Instructions ==
+
+=== NOP - No operation ===
+
+* Psuedo-Instruction
+* Coded as ORI Reg8,0x00
+
+=== HALT ===
+
+* Psuedo-Instruction performs branch to self
 
 == Instruction Encoding ==
 
