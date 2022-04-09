@@ -12,7 +12,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 ** 4-bit register field (shared with address/offset)
 ** 8-bit constant (shared with address/offset)
 * 12.5 MIPS (4 of 50 MHz FPGA clocks)
-* Register File
+* [IOP16 Register File|Register File]
 ** 8 registers
 *** Reserved space in instruction set for up to 16 registers
 ** Registers are 8-bits
