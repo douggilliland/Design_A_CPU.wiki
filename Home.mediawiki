@@ -1,6 +1,6 @@
 == Design A CPU Wiki ==
 
-This CPU can be used as a Microcontroller replacement in an FPGA. The CPI is useful for offloading polled I/O or replacing CPUs in small applications. 
+This CPU can be used as a Microcontroller replacement in an FPGA and is useful for offloading polled I/O or replacing CPUs in small applications. 
 
 == Features Set ==
 
