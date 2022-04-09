@@ -5,7 +5,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 == Features Set ==
 
 * 16-bit CPU
-** Simple/consistent fields
+** Simple/consistent opcode bit fields
 *** Instructions are always only 16-bits wide
 ** 4-bit opcode
 *** Some sub-instructions allow more than 16 instructions
