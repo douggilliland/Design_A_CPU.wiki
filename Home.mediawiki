@@ -1,5 +1,3 @@
-== Design A CPU Wiki ==
-
 This CPU is intended to be used as an I/O Processor. The CPU can be used as a Microcontroller replacement in many applications. It implemented in an FPGA. It is useful for offloading polled I/O or replacing CPUs in small applications. The majority of these applications deal with 8-bit data and that's where this CPU excels.
 
 == Features Set ==
