@@ -13,11 +13,6 @@ There's also a Windows executable if you don't have Python 3 installed on your c
 pyinstaller --onefile pyAssemble_cpu_001.py
 </pre>
 
-== Documentation ==
-
-* [https://www.youtube.com/watch?v=ZtEJHF-pVU0&list=PLn__0BqzWEWNspQ0xkG5h-oSJ21EAet8H YouTube Video Series].
-* [https://github.com/douggilliland/Design_A_CPU/tree/main/Docs Documentation slides are here] (LibreOffice Impress Open document format).
-
 == Input fileName.csv ==
 
 * Input file is tightly constrained in CSV file
@@ -62,3 +57,8 @@ pyinstaller --onefile pyAssemble_cpu_001.py
 == Assembler opcodes ==
 
 <img src="https://raw.githubusercontent.com/douggilliland/Design_A_CPU/main/Docs/Opcodes.PNG"></img>
+
+== Documentation ==
+
+* [https://www.youtube.com/watch?v=ZtEJHF-pVU0&list=PLn__0BqzWEWNspQ0xkG5h-oSJ21EAet8H YouTube Video Series].
+* [https://github.com/douggilliland/Design_A_CPU/tree/main/Docs Documentation slides are here] (LibreOffice Impress Open document format).
