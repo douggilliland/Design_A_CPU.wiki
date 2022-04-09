@@ -24,7 +24,6 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 == Instruction Set ==
 
 * [[IOP16 Instructions Detail]]
-* 14+ instructions
 
 == Assembler ==
 
@@ -57,7 +56,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 
 == Peripheral Support ==
 
-* Wide [[IOP16B Peripheral Support|Peripheral Support]]
+* Extensive [[IOP16B Peripheral Support|Peripheral Support]]
 * 8-bit address (controls up to 256 peripherals)
 * 8-bit data
 * Read strobe (a couple of clocks wide)
