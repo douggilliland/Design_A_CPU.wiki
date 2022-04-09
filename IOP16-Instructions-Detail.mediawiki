@@ -40,6 +40,28 @@
 
 == ALU Instruction ==
 
+* Logical and Mathatical instructions
+
+=== XRI - Exclusive-OR Register with Immediate Value ===
+
+* Exclusive-OR Register with immediate value
+* Store back into register
+
+=== ORI - Logical OR Register with Immediate Value ===
+
+* Logical OR Register with immediate value
+* Store back into register
+
+=== ARI - Logical AND Register with Immediate Value ===
+
+* Logical AND Register with immediate value
+* Store back into register
+
+=== ADI - Add Register with Immediate Value ===
+
+* Add Register with immediate value
+* Store back into register
+
 === CMP - Compare ===
 
 * Compare register with Immediate value
