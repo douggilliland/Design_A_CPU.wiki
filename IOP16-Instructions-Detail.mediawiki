@@ -2,6 +2,22 @@
 
 <img src="https://raw.githubusercontent.com/douggilliland/Design_A_CPU/main/Docs/Opcodes.PNG"></img>
 
+== Load Instruction ==
+
+=== LRI - Load Register with Immediate Value ===
+
+* Load a register with an immediate value
+
+== Peripheral Load/Store Instructions ==
+
+=== IOR - I/O Read ===
+
+* Read peripheral address into a register
+
+=== IOW - I/O Write ===
+
+* Write value from register to peripheral address
+
 == Shift/Rotate Instructions ==
 
 * The bottom 3-bits of the instruction have the count
