@@ -101,7 +101,7 @@
 
 * Jump to address
 
-=== BEZ - Branch is Equal to Zero ===
+=== BEZ - Branch if Equal to Zero ===
 
 * If CCR Zero bit is set take branch
 
