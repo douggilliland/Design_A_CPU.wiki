@@ -1,7 +1,5 @@
 == Instructions ==
 
-<img src="https://raw.githubusercontent.com/douggilliland/Design_A_CPU/main/Docs/Opcodes.PNG"></img>
-
 == Load Instruction ==
 
 === LRI - Load Register with Immediate Value ===
@@ -116,3 +114,8 @@
 === BNE - Branch if Not Equal ===
 
 * If CCR Equal bit is clear take branch
+
+== Instruction Encoding ==
+
+<img src="https://raw.githubusercontent.com/douggilliland/Design_A_CPU/main/Docs/Opcodes.PNG"></img>
+
