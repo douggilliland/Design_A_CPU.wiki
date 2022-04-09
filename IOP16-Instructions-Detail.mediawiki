@@ -38,7 +38,7 @@
 * Rotate register right by 1
 * Rotate Register LSB into Register Most Significant bit
 
-== Flow Control ==
+== Flow Control Instructions ==
 
 * Various instructions that can alter program flow
 * Some are conditional
