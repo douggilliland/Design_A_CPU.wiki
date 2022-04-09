@@ -38,24 +38,43 @@
 * Rotate register right by 1
 * Rotate Register LSB into Register Most Significant bit
 
+== ALU Instruction ==
+
+=== CMP - Compare ===
+
+* Compare register with Immediate value
+* Set Conditional Code Register (CCR) bits
+
 == Flow Control Instructions ==
 
 * Various instructions that can alter program flow
-* Some are conditional
+* Some are conditional branches, Bxx
 
 === RTS - Return from Subroutine ===
 
 * Pops the program stack to use as a return address
 
-=== ===
+=== JSR - Jump to Subroutine ===
 
-=== ===
+* Push next address onto stack
+* Jump to address
 
-=== ===
+=== JMP - Jump ===
 
-=== ===
+* Jump to address
 
+=== BEZ - Branch is Equal to Zero ===
 
+* If CCR Zero bit is set take branch
 
+=== BNZ - Branch if Not Zero ===
 
+* If CCR Zero bit is not set take branch
 
+=== BEQ - Branch if Equal ===
+
+* If CCR Equal bit is set take branch
+
+=== BNE - Branch if Not Equal ===
+
+* If CCR Equal bit is clear take branch
