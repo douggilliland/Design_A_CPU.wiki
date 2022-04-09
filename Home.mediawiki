@@ -17,7 +17,7 @@ This CPU can be used as a Microcontroller replacement in an FPGA. The CPU is des
 
 === Assembler ===
 
-* [https://github.com/douggilliland/Design_A_CPU/tree/main/Assembler Assembler]
+* [[Assembler]]
 
 === Target Hardware ===
 
